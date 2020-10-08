@@ -7,7 +7,7 @@ Features:
 Pause
 Profiles
 Highscore list
-Auto saving
-Customoziation
+Autosaving
+Customization
 Cheats
-To see what were the instructions given for the project by my teacher see the instructions tab in the wiki
+To see what were the instructions given for the project by my teacher [click here](https://github.com/NicolasHelb/MemoryAlphabet/wiki/Instructions-of-the-project)
